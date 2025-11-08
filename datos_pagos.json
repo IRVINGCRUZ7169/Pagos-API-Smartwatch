@@ -1,0 +1,572 @@
+[
+ {
+  "cedula_usuario": "5442062",
+  "payment_id": "141",
+  "description": "Nelly Josefina Tovar Delgado",
+  "plan": "FIBRA 350MB",
+  "amount": 30,
+  "currency": "USD",
+  "due_date": "02\/12\/25"
+ },
+ {
+  "cedula_usuario": "5442397",
+  "payment_id": "1690",
+  "description": "OSWALDO ROJAS GAGOVEN",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "02\/12\/25"
+ },
+ {
+  "cedula_usuario": "5911111",
+  "payment_id": 549,
+  "description": "Padre CESAR BARRIOS",
+  "plan": "EMPRESARIAL 30",
+  "amount": 30,
+  "currency": "USD",
+  "due_date": "02\/11\/25"
+ },
+ {
+  "cedula_usuario": "6218656",
+  "payment_id": 54,
+  "description": "WILLIAMS URBANO 01",
+  "plan": "INALAMBRICO 12MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "02\/06\/25"
+ },
+ {
+  "cedula_usuario": "7154981",
+  "payment_id": 199,
+  "description": "GLADIS (KATHIELIS)",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "02\/04\/25"
+ },
+ {
+  "cedula_usuario": "7166299",
+  "payment_id": 2009,
+  "description": "E.B Francisco Farfan",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "01\/28\/25"
+ },
+ {
+  "cedula_usuario": "7170886",
+  "payment_id": 2224,
+  "description": "ISABEL ARACELIS OSORIO",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "01\/27\/25"
+ },
+ {
+  "cedula_usuario": "8598543",
+  "payment_id": 2580,
+  "description": "Cruz Marin potabilizadora",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "01\/23\/25"
+ },
+ {
+  "cedula_usuario": "8608421",
+  "payment_id": 3145,
+  "description": "Lenny Castillo (Prohibido - No Tocar)",
+  "plan": "INALAMBRICO 12MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "01\/23\/25"
+ },
+ {
+  "cedula_usuario": "8611264",
+  "payment_id": 2187,
+  "description": "Escuela Municipal San José.",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "01\/20\/25"
+ },
+ {
+  "cedula_usuario": "8611610",
+  "payment_id": 577,
+  "description": "LUIS CONTADOR NO TOCAR",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "01\/05\/25"
+ },
+ {
+  "cedula_usuario": "8612388",
+  "payment_id": 2483,
+  "description": "Vladimir Blanco",
+  "plan": "FIBRA 350MB",
+  "amount": 30,
+  "currency": "USD",
+  "due_date": "01\/01\/25"
+ },
+ {
+  "cedula_usuario": "9839381",
+  "payment_id": 2491,
+  "description": "Rafael Nuñez",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "12\/31\/24"
+ },
+ {
+  "cedula_usuario": "9915988",
+  "payment_id": 2434,
+  "description": "Maria Milagros de Freitas",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "12\/30\/24"
+ },
+ {
+  "cedula_usuario": "10001111",
+  "payment_id": 523,
+  "description": "Guardia Costera (DONACION)",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "11\/15\/24"
+ },
+ {
+  "cedula_usuario": "10247840",
+  "payment_id": 1201,
+  "description": "Carlos montero(casa)",
+  "plan": "INALAMBRICO 25MB",
+  "amount": 30,
+  "currency": "USD",
+  "due_date": "11\/11\/24"
+ },
+ {
+  "cedula_usuario": "10247840",
+  "payment_id": 800,
+  "description": "CARLOS MONTERO",
+  "plan": "INALAMBRICO 25MB",
+  "amount": 30,
+  "currency": "USD",
+  "due_date": "11\/11\/24"
+ },
+ {
+  "cedula_usuario": "10249850",
+  "payment_id": 2472,
+  "description": "MARCO ESCALA",
+  "plan": "FIBRA 500MB",
+  "amount": 40,
+  "currency": "USD",
+  "due_date": "11\/11\/24"
+ },
+ {
+  "cedula_usuario": "11101257",
+  "payment_id": 4,
+  "description": "Arturo Pardo Casa",
+  "plan": "FIBRA 350MB",
+  "amount": 30,
+  "currency": "USD",
+  "due_date": "11\/05\/24"
+ },
+ {
+  "cedula_usuario": "11104635",
+  "payment_id": 1888,
+  "description": "Mario Lopez",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "11\/02\/24"
+ },
+ {
+  "cedula_usuario": "11223344",
+  "payment_id": 615,
+  "description": "JOEL CASTILLO no tocar",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "11\/02\/24"
+ },
+ {
+  "cedula_usuario": "11750312",
+  "payment_id": 2787,
+  "description": "Milet Marinice González Mota",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "11\/01\/24"
+ },
+ {
+  "cedula_usuario": "12345678",
+  "payment_id": 2767,
+  "description": "Purificadora Agua Cristal",
+  "plan": "INALAMBRICO 12MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/31\/24"
+ },
+ {
+  "cedula_usuario": "12345678",
+  "payment_id": 2578,
+  "description": "Impresos ROA",
+  "plan": "INALAMBRICO 12MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/31\/24"
+ },
+ {
+  "cedula_usuario": "12348888",
+  "payment_id": 1965,
+  "description": "CDI Cumboto 2",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/31\/24"
+ },
+ {
+  "cedula_usuario": "12425518",
+  "payment_id": 3074,
+  "description": "IMPARQUE PUESTO DE CONTROL ROLMIQUIJA",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/31\/24"
+ },
+ {
+  "cedula_usuario": "12742984",
+  "payment_id": 3146,
+  "description": "JEAN CARLOS BETANCOURT",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "12743912",
+  "payment_id": 1756,
+  "description": "Carolina Sjostrand Carrera",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "13956998",
+  "payment_id": 1433,
+  "description": "Nuvia Gonzales NO TOCAR",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "14242739",
+  "payment_id": 3395,
+  "description": "Edgar Villalonga",
+  "plan": "INALAMBRICO 25MB",
+  "amount": 30,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "14537937",
+  "payment_id": 1988,
+  "description": "CORREDORES DE ADUANAS C.A",
+  "plan": "FIBRA 750MB",
+  "amount": 50,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "14702411",
+  "payment_id": 37,
+  "description": "Indher Ramon Rojas Guevara",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "14971441",
+  "payment_id": 3303,
+  "description": "Nestor Chacon",
+  "plan": "FIBRA REF 60",
+  "amount": 60,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "15104399",
+  "payment_id": 3436,
+  "description": "Amarilys Carolina Acasio Monsalve",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "15104925",
+  "payment_id": 1217,
+  "description": "COMERCIALIZADORA LOS MOROCHOS",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "15439358",
+  "payment_id": 713,
+  "description": "Andreina Blanco no tocar",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "16184384",
+  "payment_id": 363,
+  "description": "Kervys Edwuar Villalonga Blanco",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "16569213",
+  "payment_id": 1180,
+  "description": "Kathiuska Elizabeth Cobis Diaz",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "16570385",
+  "payment_id": 2637,
+  "description": "Jesus Ordaz",
+  "plan": "FIBRA 120MB",
+  "amount": 25,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "17025227",
+  "payment_id": 650,
+  "description": "Elder Jose Alvarado Zambrano (pupy jose gonzales)",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "17025908",
+  "payment_id": 2016,
+  "description": "Miguelito",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "17026897",
+  "payment_id": 645,
+  "description": "ANA MARTINEZ NO CORTAR!",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "17248205",
+  "payment_id": 499,
+  "description": "WILFREDO PONSD",
+  "plan": "INALAMBRICO 70MB",
+  "amount": 50,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "17515261",
+  "payment_id": 711,
+  "description": "KARINA GALVIS",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "18584737",
+  "payment_id": 1936,
+  "description": "DOCTOR JOSE ACEVEDO",
+  "plan": "FIBRA 350MB",
+  "amount": 30,
+  "currency": "USD",
+  "due_date": "10\/30\/24"
+ },
+ {
+  "cedula_usuario": "19010334",
+  "payment_id": 603,
+  "description": "yorbis (PREMIUM)",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/29\/24"
+ },
+ {
+  "cedula_usuario": "19100101",
+  "payment_id": 627,
+  "description": "Unidad Educativa Cachiri",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/29\/24"
+ },
+ {
+  "cedula_usuario": "20145957",
+  "payment_id": 2929,
+  "description": "INTT OFICINA ANDREINA ARIAS",
+  "plan": "FIBRA 120MB",
+  "amount": 25,
+  "currency": "USD",
+  "due_date": "10\/25\/24"
+ },
+ {
+  "cedula_usuario": "21531563",
+  "payment_id": 3470,
+  "description": "Gabriel Aguilar (Iglesia San Miguel Arcangel)",
+  "plan": "FIBRA 120MB",
+  "amount": 25,
+  "currency": "USD",
+  "due_date": "10\/24\/24"
+ },
+ {
+  "cedula_usuario": "22726739",
+  "payment_id": 1766,
+  "description": "ESCUELA U.E MIQUIJA",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/24\/24"
+ },
+ {
+  "cedula_usuario": "24642921",
+  "payment_id": 3241,
+  "description": "Mariana Escala",
+  "plan": "FIBRA 350MB",
+  "amount": 30,
+  "currency": "USD",
+  "due_date": "10\/24\/24"
+ },
+ {
+  "cedula_usuario": "26696701",
+  "payment_id": 2223,
+  "description": "Alexa Beatriz Rivas López",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/24\/24"
+ },
+ {
+  "cedula_usuario": "26869354",
+  "payment_id": 2935,
+  "description": "Jose Enrique Rodriguez Linares (vigilante cerro)",
+  "plan": "FIBRA 120MB",
+  "amount": 25,
+  "currency": "USD",
+  "due_date": "10\/23\/24"
+ },
+ {
+  "cedula_usuario": "27926126",
+  "payment_id": 2956,
+  "description": "Jennifer Rios (2)",
+  "plan": "FIBRA 750MB",
+  "amount": 50,
+  "currency": "USD",
+  "due_date": "10\/23\/24"
+ },
+ {
+  "cedula_usuario": "28517190",
+  "payment_id": 2357,
+  "description": "Anirak Naifer Palermo Mendoza",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/23\/24"
+ },
+ {
+  "cedula_usuario": "57448746",
+  "payment_id": 2304,
+  "description": "Julio Gonzalo Medina Gonzalez",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/23\/24"
+ },
+ {
+  "cedula_usuario": "74577499",
+  "payment_id": 718,
+  "description": "Carmen Perez",
+  "plan": "INALAMBRICO 12MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/23\/24"
+ },
+ {
+  "cedula_usuario": "99625252",
+  "payment_id": 1179,
+  "description": "JOSE MANZANO (8611264)",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "10\/23\/24"
+ },
+ {
+  "cedula_usuario": "C-299285846",
+  "payment_id": 2020,
+  "description": "( AMBULATORIO ) Consultorio de Gañango y Policia Nacional",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "09\/18\/24"
+ },
+ {
+  "cedula_usuario": "G200093277",
+  "payment_id": 2478,
+  "description": "Estación Policía Municipal INTT Transito",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "09\/16\/24"
+ },
+ {
+  "cedula_usuario": "G-200116170",
+  "payment_id": 204,
+  "description": "MERCAPUERTO",
+  "plan": "EMPRESARIAL 30",
+  "amount": 30,
+  "currency": "USD",
+  "due_date": "09\/10\/24"
+ },
+ {
+  "cedula_usuario": "G-200116170",
+  "payment_id": 240,
+  "description": "MERCAPUERTO CENTRO",
+  "plan": "EMPRESARIAL 30",
+  "amount": 30,
+  "currency": "USD",
+  "due_date": "08\/17\/24"
+ },
+ {
+  "cedula_usuario": "J200162708",
+  "payment_id": 1493,
+  "description": "INMUJERPC (DONACION)",
+  "plan": "FIBRA 40MB",
+  "amount": 20,
+  "currency": "USD",
+  "due_date": "08\/05\/24"
+ },
+ {
+  "due_date": "06\/12\/24"
+ }
+]

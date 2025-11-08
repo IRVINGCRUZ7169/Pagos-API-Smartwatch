@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache and metadata
+__pycache__/
+*.pyc
+
+# Base de Datos (NO debe subirse)
+pagos.db
+
+# Logs and build files
+*.log
+.DS_Store
+.idea/
+.gradle/
